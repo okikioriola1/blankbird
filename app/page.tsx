@@ -826,7 +826,7 @@ export default function Home() {
               </div>
               <div className="how-it-works">
                 <div className="how-heading">
-                  <span className="eyebrow">FROM TO-DO TO TA-DA</span>
+                  {/* <span className="eyebrow">FROM TO-DO TO TA-DA</span> */}
                   <span>Three small steps. One finished form.</span>
                 </div>
                 <div className="how-steps">
