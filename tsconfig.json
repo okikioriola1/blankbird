@@ -40,7 +40,9 @@
     "tests/**/*.ts",
     "scripts/create-sample.ts",
     "cloudflare-env.d.ts",
-    "next-env.d.ts"
+    "next-env.d.ts",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules",
